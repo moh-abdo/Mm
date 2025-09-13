@@ -15,6 +15,29 @@
     <link rel="stylesheet" href="portfilo style.css">
     <link rel="stylesheet" href="modals.css">
     <link rel="stylesheet" href="portfolio-modal.css">
+   <style>
+  /* تمنع أي عنصر من الخروج خارج الصفحة */
+  html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* يمنع التمرير الأفقي */
+    overflow-y: auto;   /* يسمح بالتمرير العمودي إذا احتجنا */
+    width: 100vw;
+    height: 100vh;
+  }
+
+  /* مثال على عنصر ثابت */
+  .fixed-box {
+    position: fixed; /* يبقى داخل نافذة العرض */
+    top: 20px;
+    left: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    border: 2px solid blue;
+    box-sizing: border-box; /* يمنع التمدد خارج البكسل المحدد */
+  }
+   </style> 
 </head>
 <body>
     <!-- Loading Screen -->
